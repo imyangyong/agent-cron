@@ -1,0 +1,30 @@
+{
+  "skills": {
+    "arms-weekly-charts": {
+      "commit": "5a771e006b427f13d6aca4f9c91b00d3331e8051",
+      "computedHash": "503b71a4d06cd5706bbb31fcf01b04bb04270f78bd8e9de0ec6c27bfdbd28322",
+      "skillPath": "SKILL.md",
+      "source": "git@gitlab.yeepay.com:fe/skills/arms-weekly-charts.git",
+      "sourceType": "git",
+      "sourceUrl": "git@gitlab.yeepay.com:fe/skills/arms-weekly-charts.git",
+      "via": "."
+    },
+    "tsdown": {
+      "computedHash": "29c987891882231833eaf9a44804d09647f5087e529bdf3cfce6d0f14a39c09c",
+      "skillPath": "skills/tsdown/SKILL.md",
+      "source": "tsdown",
+      "sourceType": "node_modules",
+      "version": "0.23.8"
+    },
+    "yop-metrics-dashboard": {
+      "commit": "2febf6eeaa015070b59f0be0389ec9a133a3e042",
+      "computedHash": "6b3ecbb66d3a0cc79eebed50392ec12bd7c514dd90f2bc189a6fa000bb99bed8",
+      "skillPath": "SKILL.md",
+      "source": "git@gitlab.yeepay.com:fe/skills/yop-metrics-dashboard.git",
+      "sourceType": "git",
+      "sourceUrl": "git@gitlab.yeepay.com:fe/skills/yop-metrics-dashboard.git",
+      "via": "."
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,63 @@
+{
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@12.16.1",
+  "description": "Cron scheduler for AI agents",
+  "author": "Yong <yongyang9410@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/imyangyong/agent-cron#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imyangyong/agent-cron.git"
+  },
+  "bugs": "https://github.com/imyangyong/agent-cron/issues",
+  "keywords": [
+    "agent",
+    "cron",
+    "cli"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./cli": "./dist/cli.mjs",
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.mts",
+  "bin": {
+    "agent-cron": "./dist/cli.mjs"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "ci": "pnpm run lint && pnpm run typecheck && pnpm run knip && pnpm run test --run",
+    "dev": "tsdown --watch",
+    "knip": "knip",
+    "lint": "eslint --cache",
+    "prepare": "git config core.hooksPath .githooks && simple-git-hooks && skills sync -y",
+    "test": "pnpm run build && vitest",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "catalog:dev",
+    "@types/node": "catalog:types",
+    "eslint": "catalog:dev",
+    "eslint-plugin-slop": "catalog:dev",
+    "eslint-plugin-sonarjs": "catalog:dev",
+    "knip": "catalog:dev",
+    "nano-staged": "catalog:dev",
+    "simple-git-hooks": "catalog:dev",
+    "skills": "catalog:dev",
+    "tsdown": "catalog:dev",
+    "typescript": "catalog:dev",
+    "vitest": "catalog:dev"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm i --frozen-lockfile --ignore-scripts --offline && pnpm run ci && pnpm exec nano-staged"
+  },
+  "nano-staged": {
+    "*": "eslint --fix --no-warn-ignored"
+  },
+  "skills": [
+    "git@gitlab.yeepay.com:fe/skills/yop-metrics-dashboard.git",
+    "git@gitlab.yeepay.com:fe/skills/arms-weekly-charts.git"
+  ]
+}

@@ -1,0 +1,23 @@
+*.log
+*.tgz
+.cache
+.DS_Store
+.eslintcache
+.githooks
+.idea
+.env
+.nuxt
+.temp
+.output
+.turbo
+cache
+coverage
+dist
+lib-cov
+logs
+node_modules
+skills/npm-*
+temp
+/* ---------------------------------- Agent --------------------------------- */
+.agents
+.claude
